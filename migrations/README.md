@@ -1,1 +1,1 @@
-
+Database schema is managed with Alembic. The first revision creates all SQLAlchemy model tables. Future schema changes must be added as new revision files, never edit the initial revision after production data exists.
